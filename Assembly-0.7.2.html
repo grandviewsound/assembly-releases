@@ -1,0 +1,16 @@
+<h2>Assembly 0.7.2</h2>
+<p><b>Align Selected Clips works on your own dialogue tracks.</b> Align checks each
+clip's kind of mic against its track, and it read a track's name as if it were a
+recorder's channel name. The "B" in a name like Dial B 4 made it a boom track, so every
+lav on it was refused and nothing was aligned.</p>
+<ul>
+  <li><b>A track is now checked only when its name says a kind of mic:</b> Boom, Lav,
+    Plant or Mix, as Assembly names its tracks. Otherwise each clip's kind comes from the
+    roll's name for its channel, so booms and lavs can share a track.</li>
+  <li><b>Resync Selected Clips</b> reads clips the same way.</li>
+  <li><b>A clip refused for its track says why.</b> The diagnostic report names the
+    roll's channel and what the track's name reads as.</li>
+</ul>
+<p><b>Updating from before 0.7?</b> Assembly now uses projects: the first time it
+opens, it asks to move your deep scan into one. Help ▸ Settings, Reports and Updates ▸
+What's new lists what every version brought.</p>

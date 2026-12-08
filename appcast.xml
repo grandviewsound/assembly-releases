@@ -3,6 +3,38 @@
     <channel>
         <title>Assembly</title>
         <item>
+            <title>0.7.2</title>
+            <pubDate>Mon, 07 Dec 2026 19:28:47 -0500</pubDate>
+            <sparkle:version>65</sparkle:version>
+            <sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Assembly 0.7.2</h2>
+<p><b>Align Selected Clips works on your own dialogue tracks.</b> Align checks each
+clip's kind of mic against its track, and it read a track's name as if it were a
+recorder's channel name. The "B" in a name like Dial B 4 made it a boom track, so every
+lav on it was refused and nothing was aligned.</p>
+<ul>
+  <li><b>A track is now checked only when its name says a kind of mic:</b> Boom, Lav,
+    Plant or Mix, as Assembly names its tracks. Otherwise each clip's kind comes from the
+    roll's name for its channel, so booms and lavs can share a track.</li>
+  <li><b>Resync Selected Clips</b> reads clips the same way.</li>
+  <li><b>A clip refused for its track says why.</b> The diagnostic report names the
+    roll's channel and what the track's name reads as.</li>
+</ul>
+<p><b>Updating from before 0.7?</b> Assembly now uses projects: the first time it
+opens, it asks to move your deep scan into one. Help ▸ Settings, Reports and Updates ▸
+What's new lists what every version brought.</p>
+]]></description>
+            <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly-0.7.2.zip" length="23337825" type="application/octet-stream" sparkle:edSignature="DjJk/Ma6ydfinmXmGRVas32LBye5ClAFnDGFMNKjVB9TGlKQAa8AS3AL7/OPaFKT49lG4Bz4leAzB13flWvmCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly65-62.delta" sparkle:deltaFrom="62" length="1277690" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+25/LhZWYNuCUNlXA9rrBQzk8mrCjk8bn1xKQjvHftryhcuIXiglnWkwETYb+i0WmZQsDA2ZuxTr7ZD4wopvCA=="/>
+                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly65-60.delta" sparkle:deltaFrom="60" length="2091178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="02+gq08tww+Q8HEMqbEjZUYi/Iyz+dRODWqhndrAvS1kTuO2Bittlze/8MzulnQQusRuNVc5ir2+eqLlDzeZDg=="/>
+                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly65-58.delta" sparkle:deltaFrom="58" length="2792674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dmfnbNK43zAyRJsCouc+QsYdwoT5m2DwShSMa4AOFpBVcR1XUARHK7qcUWtQyYaHK8lj+5D3BotN0pCPBOxaCQ=="/>
+                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly65-56.delta" sparkle:deltaFrom="56" length="2943730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yCGvCJrWtrFJy0H6UDFhaFzsqwUmg0eARCj8SlKBSNIotrwlpe67ml+eJJk/LOz/0qs7DaBZBvWDVE11ERFIBg=="/>
+                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly65-55.delta" sparkle:deltaFrom="55" length="2964666" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OPnqeZtcubALMGsMcYucw2fPcpxFGExbokh6JaQhETjyoIOPJDljebq+9YxnwX9A679kbERodzpBoifO57ybBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.7.1</title>
             <pubDate>Sun, 08 Nov 2026 18:31:29 -0500</pubDate>
             <sparkle:version>62</sparkle:version>
@@ -103,47 +135,6 @@ sound rolls aren't touched.</p>
                 <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly60-55.delta" sparkle:deltaFrom="55" length="2507102" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7y95IpZfIdpheFifZxJ3vfE9shz80j1gCgPl5Ke/TykTX+S0gd76/DnQDo8il8nHo/Qu+5G6AiPFlxbFHfYaCQ=="/>
                 <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly60-54.delta" sparkle:deltaFrom="54" length="2665890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bQ3hNx+Db/QWNJIiMsuWabVxMd2WcQsrc4OKjgtOVIxQeE/6tb4uP07CFPdzP+icjZrYbF+CRg3hq2S9t/ydCA=="/>
                 <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly60-52.delta" sparkle:deltaFrom="52" length="2755266" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="u99j1jhnSXL96TRPRGeLCeJEkDBKypjR62o8WtF1TVOYMeosbKhoUokTtTNUlKO4D0eo61BQrnYopz3agoGEAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.6.9</title>
-            <pubDate>Fri, 06 Nov 2026 17:58:42 -0500</pubDate>
-            <sparkle:version>58</sparkle:version>
-            <sparkle:shortVersionString>0.6.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Assembly 0.6.9</h2>
-<p>The toolbar:</p>
-<ul>
-  <li><b>Every button now has its name under it:</b> Match, Align, Scene/Shot,
-    Diagnostic and Help. Match and Scene/Shot are new, and drop down with their
-    commands.</li>
-  <li><b>Connecting to Pro Tools has moved.</b> Connect and Disconnect are in
-    the Match button now, and step 2 always says whether Assembly is connected,
-    even before a scan.</li>
-</ul>
-<p>Assembling:</p>
-<ul>
-  <li><b>Tracks can go in a folder.</b> A new option in the Tracks card puts an
-    assembly's tracks in a folder track named for your prefix, such as
-    <code>ASM Assembly</code>. It is off until you turn it on.</li>
-  <li><b>Stop finishes the step it is on, then stops.</b> It used to report a
-    connection failure at that step.</li>
-  <li><b>The custom track color no longer comes up empty.</b> If Pro Tools does
-    not give Assembly its palette, the picker now says so and tries again each
-    time it opens.</li>
-</ul>
-<p>Aligning:</p>
-<ul>
-  <li><b>The progress window says Aligning</b> rather than Assembling.</li>
-</ul>
-]]></description>
-            <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly-0.6.9.zip" length="22840470" type="application/octet-stream" sparkle:edSignature="77CbzT85tS7PRv+4V63Dq/kqVyoCr/1arf81hqD1jdPjed6Wh/ptGtuutUSY+NO94UKIT3Qg4CcHRL4GFSlWBg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly58-56.delta" sparkle:deltaFrom="56" length="1915694" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6s0f5onq9UhDN2cNsn4lzAoPbl3/Ax7vK3nc0dee9k74J0V5aCh+SzLLqOKrZeTZ8J9vHsnaDB0U54ZBAOWiBw=="/>
-                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly58-55.delta" sparkle:deltaFrom="55" length="1897034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iprxQJv6JHjlwI7eeX3xTD35fCfAiTmqvJ9XaGgo5ZJfEK+Y+xgdAUTuE8xbXGW7QQJJLFGX99udlNqEKZ8BCA=="/>
-                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly58-54.delta" sparkle:deltaFrom="54" length="2090642" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jVzJJs4EDRggwLlimoWWzgYJvAObb0fC3SNaD5mjRYVAESG+Cmnp/fnMGfeZmmxezhxh1iHJlNZUAjpTbuBEBA=="/>
-                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly58-52.delta" sparkle:deltaFrom="52" length="2233906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="c2xfi/h424e37zoCN6g4M9gVzQMkiTlMfhCgGbgaXqGnbblak86xG/NgrJnPrQo7bmWwGay36w6T+G+TKCz/Aw=="/>
-                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly58-50.delta" sparkle:deltaFrom="50" length="2792382" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bh4MODnELHpg+WnQVOmgFavHDe+hxJLS+jKc1tgDAnfqQl4rDfmmThg4KdiDEasTAhYcOUNnpAo8a3ZjrVxJBA=="/>
             </sparkle:deltas>
         </item>
     </channel>
