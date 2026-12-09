@@ -3,6 +3,40 @@
     <channel>
         <title>Assembly</title>
         <item>
+            <title>0.7.3</title>
+            <pubDate>Wed, 09 Dec 2026 00:21:07 -0500</pubDate>
+            <sparkle:version>67</sparkle:version>
+            <sparkle:shortVersionString>0.7.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Assembly 0.7.3</h2>
+<p><b>Align Selected Clips works when nothing names the boom.</b> Align lines each take
+up with its boom, and it found the boom only by name: the roll's name for the channel,
+or a track named Boom. A take where neither said boom was not aligned, and nor was any
+clip from a roll that names none of its channels.</p>
+<ul>
+  <li><b>With no boom named, a take is aligned to its clip on the topmost track.</b> Put
+    the boom's track at the top of the selection, and leave the mix out. A boom named by
+    the roll or by a track still comes first, wherever it sits.</li>
+  <li><b>Rolls that name none of their channels</b> can be aligned too. Each clip's
+    channel is taken from its name as Pro Tools gives it.</li>
+  <li><b>You're told when it happens.</b> The Align sheet says how many takes will be
+    aligned to their top track, and the report track marks each one: CHECK · aligned to
+    top track.</li>
+</ul>
+<p><b>Updating from before 0.7?</b> Assembly now uses projects: the first time it
+opens, it asks to move your deep scan into one. Help ▸ Settings, Reports and Updates ▸
+What's new lists what every version brought.</p>
+]]></description>
+            <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly-0.7.3.zip" length="23349750" type="application/octet-stream" sparkle:edSignature="2iKbktiFdSzOnmPbnT+FhuRbwuWrdwfvbHWk58s4rGQbjsLx555hiAL2HD0m7nQINZPZZU0H34gkwVzb4pj3Ag=="/>
+            <sparkle:deltas>
+                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly67-65.delta" sparkle:deltaFrom="65" length="1359102" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8RLBrPC9E1/r3lpWj2o3w74R4DRnxUPjh3JYOJp0iH8owddk9J2T60Yhx0M8JVZJ1VMNUox7/qn9cmkNc1OjDg=="/>
+                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly67-62.delta" sparkle:deltaFrom="62" length="1424378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="j7BSsTzWHpazSWS+4RHnByV55yyTTMy/WCZ5Do1z6mHOg26D9zSGjDQ3TcXeFruTDHyVVFjUVuRmTycnRPJzDA=="/>
+                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly67-60.delta" sparkle:deltaFrom="60" length="2138946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Iij1wE13qQ9C+J6Qg2N7kwC/mfRMGYpPOmanq80/hCval6h/ovDbTTr1g/8NPA38eHFGXLMsX3RYi5r5w3zrBg=="/>
+                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly67-58.delta" sparkle:deltaFrom="58" length="2850662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eHiz3F/tHOmSwAfx1J4NkSetbpMEUhjQWMgI3zbaW39lqoPdjPVhu3AAfhm2shrB/8nL+5qYPbO31k5pkno8Bg=="/>
+                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly67-56.delta" sparkle:deltaFrom="56" length="2991102" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="uipaJOPzbNFTMOiRelg7pqS+yIoId6caeHsj8UsEoNn0M1429Az50ki6kpgNfpjCtsIpqPWv0TWb2pt4J2vNAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.7.2</title>
             <pubDate>Mon, 07 Dec 2026 19:28:47 -0500</pubDate>
             <sparkle:version>65</sparkle:version>
@@ -78,63 +112,6 @@ What's new lists what every version brought.</p>
                 <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly62-56.delta" sparkle:deltaFrom="56" length="2917430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="X7nx9dx05QlGbvS3cj9GRFuMfhxNkZIFH1uYRi1Q4aqaYecMwXevqY+KVSYH3slyxccqYTYBtQJztqzzWPFNAQ=="/>
                 <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly62-55.delta" sparkle:deltaFrom="55" length="2945138" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ynFYUUP6YbbpKn1uENjKxGBASpod8mStDxJ18T09pf/YZ0N2Y+lQmv80NnaoIqBNov+Zf4SY/xy+uXR8+rX9DQ=="/>
                 <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly62-54.delta" sparkle:deltaFrom="54" length="3068718" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BFsdk+o7Zr3yb5CKfQM121qhDu4IPR2Pf7oFHVshvVNQxxDN5vj1Vv/4sA0hms2Gs6IUkPY7YWz86CAXdxTwAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.7</title>
-            <pubDate>Sat, 07 Nov 2026 17:55:16 -0500</pubDate>
-            <sparkle:version>60</sparkle:version>
-            <sparkle:shortVersionString>0.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Assembly 0.7</h2>
-<p><b>Assembly now uses projects.</b> The first time you open this version, it
-asks to move your deep scan into a project. Nothing is scanned again, and your
-sound rolls aren't touched.</p>
-<p>Why it has to move:</p>
-<ul>
-  <li><b>Each show remembers its own.</b> A project holds a show's deep scan,
-    track names, colors and options in one file. Changing shows no longer means
-    swapping the database and setting everything again.</li>
-  <li><b>Open it like any other file.</b> Double-click a project, or use
-    File ▸ Open Project… or Open Recent.</li>
-  <li><b>Several at once.</b> Each project has its own window. They take turns
-    with Pro Tools, and say so when one has to wait.</li>
-</ul>
-<p>Before you update:</p>
-<ul>
-  <li><b>You can keep the old database as a backup.</b> It's ticked whenever the
-    drive has room. On an exFAT drive it uses as much space as the deep scan, and
-    copying a large one takes a while.</li>
-  <li><b>Older versions of Assembly can't open projects,</b> so it's best if
-    everyone on a show moves together.</li>
-  <li><b>Connect the drive with your deep scan first.</b> If it isn't connected,
-    Assembly says so and asks again once it's back.</li>
-</ul>
-<p>Also new:</p>
-<ul>
-  <li><b>Options save themselves.</b> There's no Save: any option or color you
-    change is in the project straight away, and a new project starts from the
-    options you used last.</li>
-  <li><b>The wrong project is caught.</b> If a session was last used in another
-    project, Assembly says so before Match or Align.</li>
-  <li><b>A project links to its script</b> and never holds a copy, so passing a
-    project on doesn't pass the script with it.</li>
-  <li><b>Scan Sound Rolls is now ⇧⌘O.</b> ⌘O is Open Project. Open Database and
-    Choose New Database Location have gone: a deep scan lives in its project.</li>
-  <li><b>A new project goes in its rolls folder</b> unless you choose
-    somewhere else, so it travels with the rolls.</li>
-  <li><b>The probes in the Diagnostics menu are out of the way.</b> Open the
-    menu and hold Option to see them.</li>
-</ul>
-<p>Help has a new page, Moving to Projects, with all of this in more detail.</p>
-]]></description>
-            <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly-0.7.zip" length="23072954" type="application/octet-stream" sparkle:edSignature="XSNCZnxSflVoX2uXLCW+uQ1w/ri0xPmY02jj70Ob3GuyPcbXB+PTof/ZLYkG9LZWZJd0oon0SemROGFivwaFBg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly60-58.delta" sparkle:deltaFrom="58" length="2295074" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iqAABq8TS9Gld0JOfHH1GOkgcEJcCK/QK215BuyMTn2u6PUR5ac04nQhXngsl3HI29s+agltfIMYAs06d5lpAw=="/>
-                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly60-56.delta" sparkle:deltaFrom="56" length="2483978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LRV5qe4X4xgFNSTIf7Od2r7pkqTOLD9b/X/F82RquD9kx/nwgDkIXFCshIXtavTgyRddv69lzlLXoLHvAcB9Dg=="/>
-                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly60-55.delta" sparkle:deltaFrom="55" length="2507102" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7y95IpZfIdpheFifZxJ3vfE9shz80j1gCgPl5Ke/TykTX+S0gd76/DnQDo8il8nHo/Qu+5G6AiPFlxbFHfYaCQ=="/>
-                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly60-54.delta" sparkle:deltaFrom="54" length="2665890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bQ3hNx+Db/QWNJIiMsuWabVxMd2WcQsrc4OKjgtOVIxQeE/6tb4uP07CFPdzP+icjZrYbF+CRg3hq2S9t/ydCA=="/>
-                <enclosure url="https://grandviewsound.github.io/assembly-releases/Assembly60-52.delta" sparkle:deltaFrom="52" length="2755266" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="u99j1jhnSXL96TRPRGeLCeJEkDBKypjR62o8WtF1TVOYMeosbKhoUokTtTNUlKO4D0eo61BQrnYopz3agoGEAw=="/>
             </sparkle:deltas>
         </item>
     </channel>
