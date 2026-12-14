@@ -1,0 +1,21 @@
+<h2>Assembly 0.7.5</h2>
+<p><b>Align to the top clip.</b> The <b>Align</b> button in the toolbar, and the Session
+menu, have a new <b>Align Selected Clips to Top Clip (Experimental)</b>. It lines up every
+other clip of each take, booms included, with the take's clip on the topmost track,
+whatever the names say. Put the clip you want everything lined up with on the top track of
+the selection. It opens the same Align sheet; the mode you chose for Align Selected Clips
+stays as it was.</p>
+<ul>
+  <li><b>AudioSuite renders can be aligned.</b> A clip you processed with a plug-in plays
+    a new file, not the roll. Align now recognizes one by the name Pro Tools gives it, such
+    as <code>C12P02T01.A1-Mdsd3_01-01</code>, and aligns it with the take it was made from,
+    as long as a clip of that take is selected too.</li>
+  <li><b>Stereo renders move as one.</b> The <code>.L</code> and <code>.R</code> sides of a
+    render are aligned alike, so the image between them stays. Select both sides.</li>
+  <li><b>Diagnostics say more about clips left alone.</b> For a clip whose exact start
+    couldn't be found, the Diagnostics report says which part of the session's export
+    didn't give it.</li>
+</ul>
+<p><b>Updating from before 0.7?</b> Assembly now uses projects: the first time it
+opens, it asks to move your deep scan into one. Help ▸ Settings, Reports and Updates ▸
+What's new lists what every version brought.</p>
